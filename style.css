@@ -1,0 +1,250 @@
+* {
+    padding : 0;
+    margin : 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+    text-decoration: none;
+    scroll-behavior: smooth;
+    list-style: none;
+}
+
+
+header {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+    color: white;
+    padding: 20px 30px;
+    border-radius: 48px;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    text-wrap: nowrap;
+    transition: 0.3s ease-in-out;
+}
+
+.logo:hover {
+    background: linear-gradient(to right, #1303f7f6, #f703f7de);
+    background-clip: text;
+    color: transparent;
+    transform: scale(1.1);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+li a{
+    position: relative;
+    color: white;
+    font-weight: 400;
+    font-size: 22px;
+}
+
+li a::before {
+    position: absolute;
+    content: '';
+    width: 0;
+    left: 0;
+    height: 5px;
+    top: 25px;
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+    background: linear-gradient(to right, #1303f7f6, #f703f7de);
+}
+
+li a:hover::before {
+    width: 100%;
+}
+
+#menu-icon {
+    font-size: 25px;
+    display: none;
+}
+
+section {
+    min-height: 100vh;
+    top: 128px 12%;
+    width: 100%;
+    position: relative;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   gap: 50px;
+
+}
+
+.profile img {
+   width: 30vw;
+   border-radius: 50%;
+}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.info-box h3 {
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.info-box h1 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.info-box span {
+    background: linear-gradient(to right, #1303f7f6, #f703f7de);
+    background-clip: text;
+    color: transparent;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.socials {
+    display: flex;
+    gap: 20px;
+}
+
+.socials i {
+    font-size: 50px;
+    transition: 0.3s ease-in-out;
+}
+
+.socials i:hover {
+    background: linear-gradient(to right, #1303f7f6, #f703f7de);
+    background-clip: text;
+    color: transparent;
+    transform: scale(1.1);
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   gap: 50px;
+}
+
+.about img {
+   width: 25vw;
+   height: 25vw;
+   border-radius: 50px;
+   
+}
+
+.about-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 30%;
+    font-size: 25px;
+    font-weight: 400;
+    
+}
+
+.about-info p {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.about-me {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.educational {
+    scroll-margin-top: 140px;
+}
+.educational-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.educational-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.grid-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.grid-card {
+    border: black 2px solid;
+    border-radius: 30px;
+    padding: 20px;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: left;
+    transition: 0.2s ease-in-out;
+}
+
+.grid-card:hover {
+    background: linear-gradient(to right, #1303f7f6, #f703f7de);
+    color: white;
+    transform: scale(1.05);
+}
+
+.grid-card i {
+    font-size: 40px;
+   margin-bottom: 10px;
+}
+
+.grid-card span {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.grid-card p {
+    font-size: 30px;
+    font-weight: 500;
+}
